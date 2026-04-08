@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CHAOTICKA | Ecosystem Hub</title>
+    <style>
+        :root {
+            --void-black: #050505;
+            --charcoal: #0d0d0d;
+            --neon-pink: #ff007f;
+            --pastel-pink: #ffb6c1;
+        }
+
+        body {
+            background-color: var(--void-black);
+            color: var(--pastel-pink);
+            font-family: 'Space Mono', monospace;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+        }
+
+        .hub-container {
+            max-width: 800px;
+            width: 90%;
+            text-align: center;
+        }
+
+        h1 {
+            color: var(--neon-pink);
+            font-size: clamp(2.5em, 10vw, 4em);
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            margin-bottom: 10px;
+            text-shadow: 4px 4px 0px var(--charcoal);
+        }
+
+        .tagline {
+            color: var(--pastel-pink);
+            margin-bottom: 50px;
+            font-style: italic;
+        }
+
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .project-card {
+            background-color: var(--charcoal);
+            border: 2px solid var(--neon-pink);
+            padding: 30px;
+            text-decoration: none;
+            color: inherit;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 0 15px var(--neon-pink);
+            background-color: var(--void-black);
+        }
+
+        .project-title {
+            color: var(--neon-pink);
+            font-size: 1.5em;
+            font-weight: bold;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+
+        .project-desc {
+            font-size: 0.9em;
+            line-height: 1.4;
+        }
+
+        .status {
+            display: inline-block;
+            margin-top: 15px;
+            font-size: 0.7em;
+            border: 1px solid var(--neon-pink);
+            padding: 2px 8px;
+            text-transform: uppercase;
+        }
+    </style>
+</head>
+<body>
+
+<div class="hub-container">
+    <h1>CHAOTICKA</h1>
+    <div class="tagline">Translating the Architecture of Curated Chaos.</div>
+
+    <div class="project-grid">
+        <a href="https://relink.chaoticka.xyz" class="project-card">
+            <div class="project-title">ReLink</div>
+            <div class="project-desc">Reputation-weighted discovery. Replacing "gross" ads with a curated signal market.</div>
+            <div class="status">LIVE</div>
+        </a>
+
+        <a href="https://vote.chaoticka.xyz" class="project-card">
+            <div class="project-title">Voter Gratification</div>
+            <div class="project-desc">Feeless agency. Mapping the Nano ecosystem through decentralized polling anthems.</div>
+            <div class="status">LIVE</div>
+        </a>
+
+        <a href="https://psyche.chaoticka.xyz" class="project-card">
+            <div class="project-title">Shattered Psyche</div>
+            <div class="project-desc">Forensic audio logs from a psychological firewall. Teeth and Body archives.</div>
+            <div class="status">ARCHIVE</div>
+        </a>
+    </div>
+</div>
+
+</body>
+</html>
